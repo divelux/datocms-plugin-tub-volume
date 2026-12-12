@@ -1,0 +1,64 @@
+{
+  "name": "datocms-plugin-tub-volume",
+  "description": "Fill a DatoCMS number field with the water volume of a round, rectangular or oval tub, worked out from its inside size, in US gallons or liters.",
+  "homepage": "https://diveluxwellness.com/tools/cold-plunge-volume-calculator/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/divelux/datocms-plugin-tub-volume.git"
+  },
+  "bugs": {
+    "url": "https://github.com/divelux/datocms-plugin-tub-volume/issues"
+  },
+  "private": false,
+  "version": "1.0.0",
+  "author": "DIVELUX",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "datocms-plugin",
+    "datocms",
+    "field-extension",
+    "volume",
+    "gallons",
+    "liters",
+    "calculator",
+    "cold-plunge",
+    "hot-tub"
+  ],
+  "datoCmsPlugin": {
+    "title": "Tub Volume Field",
+    "coverImage": "docs/cover-1200x800.png",
+    "previewImage": "docs/preview.png",
+    "entryPoint": "dist/index.html",
+    "permissions": []
+  },
+  "files": [
+    "dist",
+    "docs/cover-1200x800.png",
+    "docs/preview.png",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "test": "vitest run && node test/package-check.mjs",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "dependencies": {
+    "datocms-plugin-sdk": "^2.5.0",
+    "datocms-react-ui": "^2.5.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.3.0",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "happy-dom": "^20.0.0",
+    "typescript": "^5.9.3",
+    "vite": "^5.4.1",
+    "vitest": "^2.1.9"
+  }
+}
