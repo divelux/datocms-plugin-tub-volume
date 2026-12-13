@@ -1,5 +1,7 @@
 # Tub Volume Field — DatoCMS plugin
 
+> Made by **DIVELUX Wellness** ([diveluxwellness.com](https://diveluxwellness.com/)) — a US store for portable cold plunge tubs, water chillers, portable saunas and red light therapy. Free tools: [diveluxwellness.com/tools](https://diveluxwellness.com/tools/).
+
 A field editor for **Floating-point number** and **Integer** fields. Editors pick the tub shape (round/barrel, rectangular or oval), type the **inside** size and water depth, and press *Use … gal* (or *L*) to put the volume into the field. Handy for catalogs of cold plunge tubs, hot tubs, stock tanks and planters, or for spa and gym equipment records.
 
 ![Preview](https://raw.githubusercontent.com/divelux/datocms-plugin-tub-volume/main/docs/preview.png)
